@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshika Agrawal | Cybersecurity Professional</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#hero" class="logo">
+                Anshika<span class="dot">.</span>
+            </a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Expertise</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <canvas id="threat-canvas"></canvas>
+
+        <div class="hero-content">
+            <h1 class="animate__animated animate__fadeInDown">Anshika Agrawal</h1>
+            <p class="subtitle animate__animated animate__fadeInUp"><span id="typed-text"></span></p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title animate__animated" data-animation="animate__fadeInUp">Professional Summary</h2>
+            <div class="about-content">
+                <div class="about-text animate__animated" data-animation="animate__fadeInLeft">
+                    <p>I am a dedicated cybersecurity professional with a focus on protecting enterprise infrastructure and proactively hunting vulnerabilities. My expertise spans penetration testing, security auditing, and ethical hacking.</p>
+                    <p>I believe in a data-driven approach to security. Whether I am analyzing network traffic, reverse-engineering malware, or participating in advanced CTF simulations, I focus on delivering actionable security insights and robust defense strategies.</p>
+                    <p>I am currently pursuing my B.Tech in Computer Science and Engineering, specializing in IoT, Cyber Security, and Blockchain Technology at Gyan Ganga Institute of Technology and Sciences (GGITS) in Jabalpur.</p>
+                </div>
+                <div class="about-image animate__animated" data-animation="animate__fadeInRight">
+                    <img src="images/anshika.png" alt="Anshika Agrawal" onerror="this.src='https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title animate__animated" data-animation="animate__fadeInUp">Recent Projects</h2>
+            <div class="project-grid" id="project-grid">
+                </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title animate__animated" data-animation="animate__fadeInUp">Core Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.1s;"><i class="fas fa-network-wired"></i><p>Network Security</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.2s;"><i class="fas fa-user-secret"></i><p>Ethical Hacking</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.3s;"><i class="fas fa-lock"></i><p>Cryptography</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.4s;"><i class="fas fa-shield-alt"></i><p>Penetration Testing</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.5s;"><i class="fas fa-search-dollar"></i><p>Security Auditing</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.6s;"><i class="fas fa-bug"></i><p>Malware Analysis</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.7s;"><i class="fab fa-python"></i><p>Python</p></div>
+                <div class="skill-item animate__animated" data-animation="animate__fadeInUp" style="--animation-delay: 0.8s;"><i class="fas fa-server"></i><p>Cyber Defense</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title animate__animated" data-animation="animate__fadeInUp">Let's Connect</h2>
+            <p class="contact-subtitle animate__animated" data-animation="animate__fadeInUp">I am actively seeking new opportunities in cybersecurity. Connect with me to discuss how I can add value to your security team.</p>
+            <form action="https://formspree.io/f/mwvwgrgq" method="POST" class="contact-form animate__animated" data-animation="animate__fadeInUp">
+                <div class="input-group">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/anshika-agrawal-16b9a138a/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/aanshika295-gif" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+            </div>
+            <p>&copy; 2026 Anshika Agrawal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
